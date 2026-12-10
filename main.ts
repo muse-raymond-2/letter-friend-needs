@@ -27,7 +27,6 @@ function main(): void {
   }
   mkdirSync("/output", { recursive: true });
   writeFileSync("/output/entry.txt", letter, "utf8");
-  writeFileSync("entry.txt", letter, "utf8");
   process.stdout.write(letter + "\n");
 }
 
